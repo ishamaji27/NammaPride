@@ -1,0 +1,61 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2C94C">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_title"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Banner Image -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:src="@drawable/logo"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/banner_desc"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btnVerify"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/verify"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnHow"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/how"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnMaker"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/maker"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnCatalog"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/catalog"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toys</string>
+    <string name="app_title">Namma Pride</string>
+    <string name="banner_desc">Toy banner image</string>
+    <string name="verify">VERIFY MY TOY</string>
+    <string name="how">HOW IT\'S MADE</string>
+    <string name="maker">MEET THE MAKER</string>
+    <string name="catalog">TOY CATALOG</string>
+    <string name="verify_title">Verify Toy</string>
+    <string name="verify_heading">Verify Your Toy</string>
+    <string name="enter_id">Enter Toy ID</string>
+    <string name="verify_btn">VERIFY</string>
+</resources>
